@@ -1,0 +1,9 @@
+numpy
+scipy
+opencv-python
+torchvision
+
+# torch is intentionally NOT listed here — pick the right wheel for your hardware:
+#   AMD on Windows : pip install torch-directml
+#   NVIDIA         : pip install torch --index-url https://download.pytorch.org/whl/cu121
+#   CPU only       : pip install torch
